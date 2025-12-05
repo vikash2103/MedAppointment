@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="600dp"
+    android:viewportWidth="400"
+    android:viewportHeight="600">
+    
+    <!-- Organic contour lines pattern - subtle overlay -->
+    <path
+        android:pathData="M0,200 Q100,150 200,180 T400,160 L400,0 L0,0 Z"
+        android:fillColor="#FFF8F5"
+        android:fillAlpha="0.5"/>
+    
+    <path
+        android:pathData="M0,300 Q150,250 250,280 T400,260 L400,0 L0,0 Z"
+        android:fillColor="#FFE8E0"
+        android:fillAlpha="0.35"/>
+    
+    <path
+        android:pathData="M0,400 Q120,350 220,380 T400,360 L400,0 L0,0 Z"
+        android:fillColor="#FFD4C4"
+        android:fillAlpha="0.25"/>
+    
+    <path
+        android:pathData="M0,500 Q180,450 280,480 T400,460 L400,0 L0,0 Z"
+        android:fillColor="#FFC4AA"
+        android:fillAlpha="0.15"/>
+</vector>
+

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- App theme (Material 3, orange brand) -->
+    <style name="Theme.MakeMedicalAppointment" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- System bars / window -->
+        <item name="android:statusBarColor">@color/ml_orange_700</item>
+        <item name="android:navigationBarColor">@color/ml_white</item>
+        <item name="android:windowBackground">@color/ml_bg</item>
+
+        <!-- Brand colors (M3) -->
+        <item name="colorPrimary">@color/ml_orange_600</item>
+        <item name="colorOnPrimary">@color/ml_white</item>
+        <item name="colorSecondary">@color/ml_orange_500</item>
+        <item name="colorOnSecondary">@color/ml_white</item>
+
+        <!-- Surfaces / text -->
+        <item name="colorSurface">@color/ml_white</item>
+        <item name="colorOnSurface">@color/ml_text_primary</item>
+
+        <!-- ✅ Framework attribute (this fixes your colorBackground linking error) -->
+        <item name="android:colorBackground">@color/ml_bg</item>
+    </style>
+
+    <!-- Optional helpers -->
+    <style name="MedAppointment.Card">
+        <item name="android:background">@drawable/bg_card</item>
+        <item name="android:padding">20dp</item>
+    </style>
+
+    <!-- Reusable EditText style -->
+    <style name="MedAppointment.Input">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:background">@drawable/bg_input</item>
+        <item name="android:paddingLeft">14dp</item>
+        <item name="android:paddingRight">14dp</item>
+        <item name="android:textColor">@color/ml_text_primary</item>
+        <item name="android:textColorHint">@color/ml_text_secondary</item>
+    </style>
+
+    <!-- ✅ Alias: fixes "style/MedAppointment not found" errors -->
+    <style name="MedAppointment" parent="Theme.MakeMedicalAppointment" />
+
+</resources>

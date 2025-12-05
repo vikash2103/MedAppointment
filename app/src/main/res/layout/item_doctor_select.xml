@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_card"
+    android:layout_marginBottom="12dp">
+
+    <TextView
+        android:id="@+id/tvDoctorName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Dr. John Doe"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/ml_text_primary"/>
+
+    <TextView
+        android:id="@+id/tvDoctorSpecialization"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cardiologist"
+        android:textColor="@color/ml_text_secondary"
+        android:layout_marginTop="4dp"/>
+
+    <TextView
+        android:id="@+id/tvDoctorAddress"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Address"
+        android:textSize="14sp"
+        android:textColor="@color/ml_orange_600"
+        android:layout_marginTop="8dp"
+        android:clickable="true"
+        android:focusable="true"/>
+</LinearLayout>
+

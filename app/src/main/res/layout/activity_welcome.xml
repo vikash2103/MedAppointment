@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/ml_white">
+
+    <!-- Top Section (2/3 of screen) with Organic Pattern -->
+    <FrameLayout
+        android:id="@+id/topSection"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="2"
+        android:background="@drawable/bg_welcome_top_section">
+
+        <!-- Organic pattern overlay -->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/bg_welcome_pattern"
+            android:scaleType="fitXY"
+            android:alpha="0.4"/>
+
+        <!-- Logo container with MA logo and Med-Appointment text -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="60dp"
+        android:orientation="vertical"
+        android:gravity="center">
+
+            <!-- Professional MA Logo in the box -->
+            <RelativeLayout
+                android:layout_width="160dp"
+                android:layout_height="160dp"
+                android:background="@drawable/bg_logo_card_professional"
+                android:elevation="4dp">
+                
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:text="MA"
+                    android:textColor="@color/ml_orange_600"
+                    android:textSize="56sp"
+                    android:textStyle="bold"
+                    android:fontFamily="sans-serif-medium"
+                    android:letterSpacing="0.1"
+                    android:gravity="center"/>
+                    
+            </RelativeLayout>
+
+            <!-- Med-Appointment text below the logo card -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Med-Appointment"
+                android:textColor="@color/black"
+                android:textSize="14sp"
+                android:textStyle="normal"
+                android:gravity="center"/>
+
+    </LinearLayout>
+
+    </FrameLayout>
+
+    <!-- Wave Separator -->
+    <ImageView
+        android:id="@+id/waveSeparator"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:src="@drawable/bg_wave_separator"
+        android:scaleType="fitXY"
+        android:adjustViewBounds="true"/>
+
+    <!-- White Bottom Section (1/3 of screen) -->
+    <RelativeLayout
+        android:id="@+id/whiteSection"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/ml_white"
+        android:paddingLeft="32dp"
+        android:paddingRight="32dp"
+        android:paddingBottom="32dp"
+        android:paddingTop="16dp">
+
+        <!-- Welcome to MedAppointment - BOLD (Pinterest style - large and bold) -->
+        <TextView
+            android:id="@+id/tvSubtitle1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_marginTop="0dp"
+            android:text="Welcome to MedAppointment"
+            android:textColor="@color/ml_text_primary"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:letterSpacing="0.01"/>
+
+        <!-- Easily Book and Manage Your Appointments Here - Tagline (Your existing text) -->
+        <TextView
+            android:id="@+id/tvSubtitle2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/tvSubtitle1"
+            android:layout_marginTop="16dp"
+            android:text="Easily Book and Manage Your Appointments Here"
+            android:textColor="@color/ml_text_secondary"
+            android:textSize="14sp"
+            android:textStyle="normal"
+            android:gravity="center"
+            android:lineSpacingMultiplier="1.3"/>
+
+        <!-- Continue Button - Pinterest style (smaller, more subtle) -->
+        <LinearLayout
+            android:id="@+id/btnContinue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_alignParentEnd="true"
+            android:layout_marginBottom="0dp"
+            android:layout_marginEnd="0dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackground"
+            android:padding="8dp"
+            android:paddingEnd="4dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Continue"
+                android:textColor="@color/ml_text_secondary"
+                android:textSize="14sp"
+                android:textStyle="normal"
+                android:visibility="visible"
+                android:layout_marginEnd="10dp"/>
+
+            <RelativeLayout
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:background="@drawable/bg_continue_circle">
+
+                <ImageView
+                    android:layout_width="14dp"
+                    android:layout_height="14dp"
+                    android:layout_centerInParent="true"
+                    android:src="@drawable/ic_arrow_right_white"
+                    android:scaleType="fitCenter"/>
+
+            </RelativeLayout>
+
+        </LinearLayout>
+
+    </RelativeLayout>
+
+    </LinearLayout>

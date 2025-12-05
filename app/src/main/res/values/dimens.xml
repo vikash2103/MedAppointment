@@ -1,0 +1,6 @@
+<resources>
+    <dimen name="ml_card_radius">24dp</dimen>
+    <dimen name="ml_card_elevation">8dp</dimen>
+    <dimen name="ml_button_height">52dp</dimen>
+    <dimen name="ml_button_radius">20dp</dimen>
+</resources>

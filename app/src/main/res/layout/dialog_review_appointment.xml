@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:id="@+id/tvReviewPatient"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Patient: Mr. Alice"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/tvReviewReason"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Reason text"
+        android:layout_marginTop="8dp"/>
+
+    <TextView
+        android:id="@+id/tvReviewTimestamp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Requested on ..."
+        android:layout_marginTop="4dp"/>
+
+    <EditText
+        android:id="@+id/etClinicalNotes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Clinical Notes (optional)"
+        android:inputType="textMultiLine"
+        android:minLines="3"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_input"
+        android:padding="12dp"/>
+
+</LinearLayout>
+

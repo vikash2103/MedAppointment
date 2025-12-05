@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:minHeight="72dp">
+
+    <TextView
+        android:id="@+id/tvSpecialistCategory"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Category"
+        android:textSize="12sp"
+        android:textColor="@color/ml_text_secondary"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp"/>
+
+    <TextView
+        android:id="@+id/tvSpecialistName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Specialist Name"
+        android:textSize="16sp"
+        android:textColor="@color/ml_text_primary"
+        android:textStyle="bold"
+        android:layout_marginBottom="4dp"/>
+
+    <TextView
+        android:id="@+id/tvSpecialistDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Description"
+        android:textSize="13sp"
+        android:textColor="@color/ml_text_secondary"
+        android:lineSpacingMultiplier="1.2"/>
+
+</LinearLayout>
+

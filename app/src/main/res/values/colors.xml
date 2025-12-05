@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ========== BRAND THEME (Brown Primary) ========== -->
+    <color name="ml_orange_500">#8B4513</color>
+    <color name="ml_orange_600">#654321</color>
+    <color name="ml_orange_700">#5D4037</color>
+    <color name="ml_orange_light">#EFEBE9</color>
+
+    <!-- ========== TEXT & SURFACE COLORS ========== -->
+    <color name="ml_text_primary">#222222</color>
+    <color name="ml_text_secondary">#6B7280</color>
+    <color name="ml_white">#FFFFFF</color>
+    <color name="ml_bg">#F5F7FB</color>
+    <color name="ml_border">#E5E7EB</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- ========== RIPPLE / PRESSED STATES ========== -->
+    <!-- A subtle white overlay for pressed/ripple effects -->
+    <color name="ml_ripple">#1FFFFFFF</color>
+
+    <!-- ========== ROLE COLORS ========== -->
+    <!-- Patient (Blue tones) -->
+    <color name="ml_blue_1">#2563EB</color>
+    <color name="ml_blue_2">#1D4ED8</color>
+
+    <!-- Doctor (Indigo tones) -->
+    <color name="ml_indigo_1">#4F46E5</color>
+    <color name="ml_indigo_2">#4338CA</color>
+
+    <!-- Pharmacy (Violet tones) -->
+    <color name="ml_violet_1">#7C3AED</color>
+    <color name="ml_violet_2">#6D28D9</color>
+
+    <!-- ========== UTILITY COLORS (Optional) ========== -->
+    <!-- Light gray placeholder or divider -->
+    <color name="ml_gray_light">#F2F2F2</color>
+    <!-- Shadow overlay -->
+    <color name="ml_shadow">#33000000</color>
+
+    <!-- Status Colors -->
+    <color name="ml_green_600">#4CAF50</color>
+    <color name="ml_red_600">#EF4444</color>
+
+</resources>

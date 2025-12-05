@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_card">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/tvPrescriptionDoctor"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Dr. Jane Smith"
+            android:textStyle="bold"
+            android:textColor="@color/ml_text_primary"/>
+
+        <TextView
+            android:id="@+id/tvPrescriptionStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PENDING"
+            android:textSize="12sp"
+            android:textColor="@color/ml_white"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="4dp"
+            android:background="@drawable/bg_status_pending"
+            android:textAllCaps="true"
+            android:layout_marginEnd="8dp"/>
+
+        <ImageButton
+            android:id="@+id/btnDelete"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/ic_delete"
+            android:background="@drawable/bg_delete_button"
+            android:contentDescription="Delete prescription"
+            android:padding="7dp"
+            android:scaleType="fitCenter"/>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvPrescriptionDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Issued on Oct 26, 2025"
+        android:textColor="@color/ml_text_secondary"
+        android:layout_marginTop="4dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Medications:"
+        android:textStyle="bold"
+        android:textSize="14sp"
+        android:layout_marginTop="12dp"/>
+
+    <TextView
+        android:id="@+id/tvMedications"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="No medications"
+        android:textColor="@color/ml_text_secondary"
+        android:layout_marginTop="4dp"/>
+
+    <TextView
+        android:id="@+id/tvPharmacyAddress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textColor="@color/ml_orange_600"
+        android:textSize="12sp"
+        android:layout_marginTop="8dp"
+        android:visibility="gone"
+        android:clickable="true"
+        android:focusable="true"
+        android:paddingVertical="4dp"
+        android:drawableStart="@android:drawable/ic_dialog_map"
+        android:drawablePadding="6dp"
+        android:gravity="center_vertical"/>
+
+</LinearLayout>
+

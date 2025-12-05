@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:padding="16dp"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/tvSummary"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Summary" android:textStyle="bold" android:textSize="20sp"/>
+
+    <TextView
+        android:id="@+id/tvHighScore"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="High Score: -" android:paddingTop="8dp"/>
+
+    <Button
+        android:id="@+id/btnPlayAgain"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="@string/play_again" android:layout_marginTop="16dp"/>
+
+    <Button
+        android:id="@+id/btnExit"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="@string/exit" android:layout_marginTop="8dp"/>
+</LinearLayout>

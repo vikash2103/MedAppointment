@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/ml_bg">
+
+    <!-- AppBar / Header -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardElevation="4dp"
+        app:cardCornerRadius="0dp"
+        android:backgroundTint="@color/ml_orange_600">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="16dp"
+            android:gravity="center_vertical">
+
+            <!-- Back Button -->
+            <ImageButton
+                android:id="@+id/btnBack"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@android:drawable/ic_menu_revert"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Back"
+                android:tint="@color/ml_white"
+                android:padding="12dp"/>
+
+            <!-- Title -->
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Doctor Leave Requests"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/ml_white"
+                android:layout_marginStart="8dp"/>
+
+            <!-- Info Icon -->
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@android:drawable/ic_menu_info_details"
+                android:tint="@color/ml_white"
+                android:contentDescription="Info"/>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Content Area -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- RecyclerView for Leave Requests -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerViewLeaveRequests"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="16dp"
+            android:clipToPadding="false"/>
+
+        <!-- Empty State -->
+        <LinearLayout
+            android:id="@+id/layoutEmptyState"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="32dp"
+            android:visibility="gone">
+
+            <!-- Empty State Icon -->
+            <ImageView
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:src="@drawable/ic_calendar_people"
+                android:tint="@color/ml_text_secondary"
+                android:alpha="0.3"
+                android:contentDescription="No leave requests"/>
+
+            <!-- Empty State Title -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="No Leave Requests"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/ml_text_primary"
+                android:layout_marginTop="24dp"/>
+
+            <!-- Empty State Message -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="No doctor has applied for leave yet"
+                android:textSize="16sp"
+                android:textColor="@color/ml_text_secondary"
+                android:layout_marginTop="8dp"
+                android:gravity="center"
+                android:textAlignment="center"/>
+
+            <!-- Decorative subtext -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Leave requests will appear here when doctors apply"
+                android:textSize="14sp"
+                android:textColor="@color/ml_text_secondary"
+                android:layout_marginTop="16dp"
+                android:gravity="center"
+                android:textAlignment="center"
+                android:alpha="0.7"/>
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

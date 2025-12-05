@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">KidsFunGame</string>
+    <string name="range_hint">Range: depends on Year &amp; Operator</string>
+    <string name="game_title">Kids Arithmetic Game</string>
+    <string name="choose_operator">Choose operator</string>
+    <string name="year_label">Year (1–5)</string>
+    <string name="start_game">Start Game</string>
+    <string name="submit">Submit</string>
+    <string name="play_again">Play Again</string>
+    <string name="exit">Exit</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Medical Appointment</string>
+    <string name="brand_name">MedAppointment</string>
+    <string name="back">Back</string>
+    <!-- Google Sign-In Web Client ID - Get this from Firebase Console > Project Settings > Your apps > Web app configuration -->
+    <string name="default_web_client_id">YOUR_WEB_CLIENT_ID_HERE</string>
+</resources>

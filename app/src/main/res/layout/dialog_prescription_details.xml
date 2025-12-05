@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="24dp"
+    android:background="@color/ml_white">
+
+    <!-- Title with Close Button -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="8dp">
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Prescription Details"
+            android:textStyle="bold"
+            android:textSize="20sp"/>
+        <TextView
+            android:id="@+id/btnClose"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:text="✕"
+            android:textSize="20sp"
+            android:gravity="center"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"/>
+    </LinearLayout>
+
+    <!-- MedAppointment Heading -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MedAppointment Prescription"
+        android:textColor="@color/ml_orange_600"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Patient and Doctor Info -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="8dp">
+        <TextView
+            android:id="@+id/tvPatientInfo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Patient: "
+            android:textSize="14sp"/>
+        <TextView
+            android:id="@+id/tvDoctorInfo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Doctor: "
+            android:textSize="14sp"/>
+    </LinearLayout>
+
+    <!-- Issued On and Status -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="16dp">
+        <TextView
+            android:id="@+id/tvIssuedOn"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Issued On: "
+            android:textSize="14sp"/>
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pending"
+            android:textColor="@color/ml_orange_600"
+            android:textStyle="bold"
+            android:textSize="14sp"/>
+    </LinearLayout>
+
+    <!-- Patient Message Section (if shown to pharmacy) -->
+    <LinearLayout
+        android:id="@+id/layoutPatientMessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginBottom="16dp"
+        android:visibility="gone">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Doctor's Instructions for Patient:"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:textColor="@color/ml_orange_600"
+            android:layout_marginBottom="8dp"/>
+        <TextView
+            android:id="@+id/tvPatientMessage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="14sp"
+            android:padding="12dp"
+            android:background="@color/ml_bg"
+            android:textColor="@color/ml_text_primary"/>
+    </LinearLayout>
+
+    <!-- Updated Prescription Banner (for pharmacies, shown conditionally in code) -->
+    <TextView
+        android:id="@+id/tvUpdatedBanner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="UPDATED PRESCRIPTION - MARK IT FULFILLED"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/ml_green_600"
+        android:gravity="center"
+        android:padding="8dp"
+        android:background="@color/ml_bg"
+        android:visibility="gone"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Medications Section -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Medications:"
+        android:textStyle="bold"
+        android:textSize="14sp"
+        android:layout_marginBottom="8dp"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:maxHeight="200dp"
+        android:layout_marginBottom="16dp">
+        <TextView
+            android:id="@+id/tvMedications"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No medications"
+            android:textSize="14sp"
+            android:padding="12dp"
+            android:background="@color/ml_bg"/>
+    </ScrollView>
+
+    <!-- Action Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="end|center_vertical"
+        android:layout_marginTop="8dp">
+        <ImageButton
+            android:id="@+id/btnDownload"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginEnd="8dp"
+            android:src="@drawable/ic_download"
+            android:backgroundTint="@color/ml_orange_600"
+            android:contentDescription="Download"
+            android:scaleType="centerInside"
+            android:padding="12dp"
+            android:tint="@android:color/white"/>
+        <Button
+            android:id="@+id/btnPrint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Print"
+            android:layout_marginEnd="8dp"
+            android:backgroundTint="@color/ml_text_secondary"
+            android:minWidth="0dp"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"/>
+        <Button
+            android:id="@+id/btnMarkFulfilled"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mark as Fulfilled"
+            android:backgroundTint="@color/ml_green_600"
+            android:minWidth="0dp"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"/>
+    </LinearLayout>
+
+</LinearLayout>
+

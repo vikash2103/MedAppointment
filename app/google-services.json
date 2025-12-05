@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "298565673783",
+    "firebase_url": "https://madatabase-b45b4-default-rtdb.firebaseio.com",
+    "project_id": "madatabase-b45b4",
+    "storage_bucket": "madatabase-b45b4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:298565673783:android:e6bcae6a8b692c48b370b2",
+        "android_client_info": {
+          "package_name": "com.app1.makemedicalappointment"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMMnCONkP75Z8jEyrUr5NQJ5Ab6g5YlPk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

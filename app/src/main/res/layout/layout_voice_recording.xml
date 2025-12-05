@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="#4A90E2"
+    android:padding="12dp"
+    android:gravity="center_vertical"
+    android:minHeight="56dp">
+
+    <!-- Delete/Cancel button -->
+    <ImageView
+        android:id="@+id/btnDeleteRecording"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:src="@android:drawable/ic_menu_delete"
+        android:tint="@android:color/white"
+        android:padding="6dp"
+        android:contentDescription="Delete recording" />
+
+    <!-- Waveform visualization -->
+    <LinearLayout
+        android:id="@+id/waveformContainer"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="12dp">
+
+        <!-- Waveform bars will be added programmatically -->
+        <TextView
+            android:id="@+id/tvWaveform"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="●●●●●"
+            android:textColor="@android:color/white"
+            android:textSize="16sp"
+            android:letterSpacing="0.1" />
+
+    </LinearLayout>
+
+    <!-- Timer -->
+    <TextView
+        android:id="@+id/tvRecordingTimer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="00:00"
+        android:textColor="@android:color/white"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:paddingEnd="12dp" />
+
+    <!-- Send button -->
+    <ImageView
+        android:id="@+id/btnSendRecording"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:src="@android:drawable/ic_menu_send"
+        android:tint="@android:color/white"
+        android:padding="6dp"
+        android:contentDescription="Send recording" />
+
+</LinearLayout>
+

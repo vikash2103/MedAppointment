@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical" android:padding="16dp"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/tvHeader"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Game" android:textStyle="bold" android:textSize="18sp"/>
+
+    <TextView
+        android:id="@+id/tvProgress"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Question 1/5" android:paddingTop="4dp"/>
+
+    <TextView
+        android:id="@+id/tvTimer"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Time: 20s" android:textStyle="bold" android:paddingBottom="8dp"/>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        card_view:cardCornerRadius="12dp" card_view:cardUseCompatPadding="true">
+
+        <LinearLayout
+            android:orientation="vertical" android:padding="16dp"
+            android:layout_width="match_parent" android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tvQuestion"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="5 + 7 = ?" android:textSize="24sp" android:textStyle="bold"/>
+
+            <EditText
+                android:id="@+id/etAnswer"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:hint="Your answer" android:inputType="numberSigned" android:layout_marginTop="12dp"/>
+
+            <Button
+                android:id="@+id/btnSubmit"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="@string/submit" android:layout_marginTop="12dp"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+        android:id="@+id/tvFeedback"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="" android:textSize="16sp"/>
+
+    <GridLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:columnCount="3" android:rowCount="4" android:layout_marginTop="8dp">
+
+        <Button android:id="@+id/btnNum1" android:layout_width="0dp" android:layout_height="wrap_content" android:text="1" android:layout_columnWeight="1"/>
+        <Button android:id="@+id/btnNum2" android:layout_width="0dp" android:layout_height="wrap_content" android:text="2" android:layout_columnWeight="1"/>
+        <Button android:id="@+id/btnNum3" android:layout_width="0dp" android:layout_height="wrap_content" android:text="3" android:layout_columnWeight="1"/>
+
+        <Button android:id="@+id/btnNum4" android:layout_width="0dp" android:layout_height="wrap_content" android:text="4" android:layout_columnWeight="1"/>
+        <Button android:id="@+id/btnNum5" android:layout_width="0dp" android:layout_height="wrap_content" android:text="5" android:layout_columnWeight="1"/>
+        <Button android:id="@+id/btnNum6" android:layout_width="0dp" android:layout_height="wrap_content" android:text="6" android:layout_columnWeight="1"/>
+
+        <Button android:id="@+id/btnNum7" android:layout_width="0dp" android:layout_height="wrap_content" android:text="7" android:layout_columnWeight="1"/>
+        <Button android:id="@+id/btnNum8" android:layout_width="0dp" android:layout_height="wrap_content" android:text="8" android:layout_columnWeight="1"/>
+        <Button android:id="@+id/btnNum9" android:layout_width="0dp" android:layout_height="wrap_content" android:text="9" android:layout_columnWeight="1"/>
+
+        <Button android:id="@+id/btnClear" android:layout_width="0dp" android:layout_height="wrap_content" android:text="CLR" android:layout_columnWeight="1"/>
+        <Button android:id="@+id/btnNum0" android:layout_width="0dp" android:layout_height="wrap_content" android:text="0" android:layout_columnWeight="1"/>
+        <Button android:id="@+id/btnMinus" android:layout_width="0dp" android:layout_height="wrap_content" android:text="-" android:layout_columnWeight="1"/>
+    </GridLayout>
+
+</LinearLayout>

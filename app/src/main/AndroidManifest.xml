@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.app1.makemedicalappointment">
+
+    <!-- Internet + Network + Notifications -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Location permissions for map address selection -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <!-- Storage permissions for downloading prescriptions -->
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" 
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" 
+        android:maxSdkVersion="32" />
+    <!-- Media permissions for image picker (Android 13+) -->
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <!-- Microphone permission for voice recording -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <application
+        android:name=".App"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Medical Appointment"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MakeMedicalAppointment"
+        tools:targetApi="31">
+
+        <!-- FileProvider for image cropping -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <!-- uCrop Activity for image cropping -->
+        <activity
+            android:name="com.yalantis.ucrop.UCropActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+            android:exported="false" />
+
+        <!-- Medicine reminder receiver -->
+        <receiver
+            android:name=".reminders.ReminderReceiver"
+            android:exported="false" />
+
+        <!-- Splash screen (used for routing after login) -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="false" />
+
+        <!-- Authentication screens -->
+        <activity android:name=".LoginActivity" android:exported="false" />
+        <activity android:name=".RegisterActivity" android:exported="false" />
+        <activity android:name=".ResetPasswordActivity" android:exported="false" />
+        <activity android:name=".AdminLoginActivity" android:exported="false" />
+        <activity android:name=".ActivityHistoryActivity" android:exported="false" />
+        <activity android:name=".SelectDoctorActivity" android:exported="false" />
+        <activity android:name=".SelectPharmacyActivity" android:exported="false" />
+        <activity android:name=".BookAppointmentActivity" android:exported="false" />
+        <activity android:name=".RequestPrescriptionActivity" android:exported="false" />
+        <activity android:name=".EditProfileActivity" android:exported="false" />
+        <activity android:name=".CreatePrescriptionActivity" android:exported="false" />
+
+        <!-- Dashboards -->
+        <activity android:name=".DoctorDashboardActivity" android:exported="false" />
+        <activity android:name=".DoctorActivityActivity" android:exported="false" />
+        <activity android:name=".DoctorMessagesActivity" android:exported="false" />
+        <activity android:name=".ApplyLeaveActivity" android:exported="false" />
+        <activity android:name=".PatientDashboardActivity" android:exported="false" />
+        <activity android:name=".PatientAllAppointmentsActivity" android:exported="false" />
+        <activity android:name=".PatientActivityHistoryActivity" android:exported="false" />
+        <activity android:name=".PharmacyDashboardActivity" android:exported="false" />
+        <activity android:name=".PharmacyActivityActivity" android:exported="false" />
+        <activity android:name=".PharmacyMessagesActivity" android:exported="false" />
+        <activity android:name=".AdminDashboardActivity" android:exported="false" />
+        <activity android:name=".AdminMessagesActivity" android:exported="false" />
+        <activity android:name=".AdminChatActivity" android:exported="false" />
+        <activity android:name=".AdminChatConversationActivity" android:exported="false" />
+        <activity android:name=".DoctorLeaveManagementActivity" android:exported="false" />
+        <activity android:name=".ImagePreviewActivity" android:exported="false" />
+
+        <!-- Optional / internal -->
+        <activity android:name=".MainActivity" android:exported="false" />
+        <activity android:name=".RoleLoginActivity" android:exported="false" />
+
+        <!-- Diagnostic launcher (keep for testing only, not main entry) -->
+        <activity
+            android:name=".MinimalLauncherActivity"
+            android:exported="false" />
+
+        <!-- ✅ Primary launcher screen -->
+        <activity
+            android:name=".WelcomeActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
